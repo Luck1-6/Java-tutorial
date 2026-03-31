@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Java Beginner Tutorial
 
 This repository contains a comprehensive Java tutorial organized by chapters. Each chapter focuses on a specific topic with example code.
@@ -162,3 +163,7 @@ java HelloWorld
 Follow the chapters in order for a structured learning experience. Start with Chapter 1 and progress sequentially.
 
 Happy coding!
+=======
+# Java-tutorial
+This is java tutrial of all concepts
+>>>>>>> 256cf69cd39b086af0c498aab5e7f518402678a8
